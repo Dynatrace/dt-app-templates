@@ -26,9 +26,9 @@
     "@dynatrace-sdk/navigation": "^2.3.2",
     "@dynatrace-sdk/react-hooks": "^1.15.4",
     "@dynatrace-sdk/user-preferences": "^1.1.6",
-    "@dynatrace/strato-components": "^3.19.0",
-    "@dynatrace/strato-design-tokens": "^1.8.1",
-    "@dynatrace/strato-icons": "^2.7.0",
+    "@dynatrace/strato-components": "^3.20.0",
+    "@dynatrace/strato-design-tokens": "^1.8.2",
+    "@dynatrace/strato-icons": "^2.8.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-is": "^19.3.1",
@@ -50,7 +50,7 @@
     "{{dtApp}}": "{{version}}",
     "@eslint/js": "^10.0.1",
     "@microsoft/eslint-plugin-sdl": "^1.1.0",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "eslint": "^10.16.0",
@@ -61,6 +61,6 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-security": "^4.2.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   }
 }
